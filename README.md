@@ -9,7 +9,7 @@
 
 ## 🚀 About Me
 
-* 🔭 Currently working on [Aunty Bingo](https://github.com/shahariarreign/Aunty-Bingo)
+* 🔭 Currently working on [Office Hours](https://github.com/pointfex-hq/Office-Hours)
 * 🌱 Currently exploring Machine Learning and Computer Vision
 * 💻 Interested in software development, problem-solving, and building practical projects.
 * 📫 Reach me at [shahariar.mahmud99@gmail.com](mailto:shahariar.mahmud99@gmail.com)
